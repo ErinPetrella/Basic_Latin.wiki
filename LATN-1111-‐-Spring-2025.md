@@ -1,0 +1,1 @@
+Welcome to the landing page for LATN 1111, Basic Latin, in Spring 2025, at Fairfield University, using Prof. Libatique's course design. Use the navigation menu to the left (or above on mobile) to see [information specific to our course](https://introlatin.github.io/course_info) or the [textbook for the course](https://introlatin.github.io/textbook).
